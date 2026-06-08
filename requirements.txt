@@ -1,0 +1,8 @@
+# NOTE: install the ROCm build of torch separately on the GPU host:
+#   pip install --index-url https://download.pytorch.org/whl/rocm6.1 torch
+# On CPU-only machines, a normal `pip install torch` works for testing.
+torch>=2.3.0
+transformers>=4.44.0
+accelerate>=0.33.0
+sentencepiece>=0.2.0
+huggingface-hub>=0.24.0
